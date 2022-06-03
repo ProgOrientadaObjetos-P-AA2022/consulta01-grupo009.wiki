@@ -1,6 +1,14 @@
 # **Python**
 Python es un lenguaje de programación de alto nivel que se utiliza para desarrollar aplicaciones de todo tipo. A diferencia de otros lenguajes como **Java** o **.NET**, se trata de un lenguaje interpretado, es decir, que no es necesario compilarlo para ejecutar las aplicaciones escritas en Python, sino que se ejecutan directamente por el ordenador usando un programa denominado interpretador, por lo que no es necesario “traducirlo” a lenguaje máquina
 ### **¿Dónde se usa Python?**
-- **En análisis de datos y en big data.**
-- **En la minería de datos**
-- **En la creación de inteligencia artificial (IA).**
+- En análisis de datos y en big data.
+- En la minería de datos
+- En la creación de inteligencia artificial (IA).
+- En Blockchain, que es una base de datos muy conocida por ser la base sobre la que se sustentan las criptomonedas
+- En el aprendizaje automático siendo esto de mucha ayuda para las (IA)
+- En el desarrollo web
+- En la creación de juegos y gráficos 3D
+### **Clases en Python**
+Las clases proveen una forma de empaquetar datos y funcionalidad juntos. Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nuevas instancias de ese tipo. Cada instancia de clase puede tener atributos adjuntos para mantener su estado. Las instancias de clase también pueden tener métodos (definidos por su clase) para modificar su estado. Python es un lenguaje orientado a objetos, de modo que tiene soporte de primer nivel para la creación de clases. No obstante, no es condición necesaria hacer uso de ellas para poder crear un programa (esto ocurre en otros lenguajes, como Java).
+
+Las clases de Python proveen todas las características normales de la Programación Orientada a Objetos: el mecanismo de la herencia de clases permite múltiples clases base, una clase derivada puede sobreescribir cualquier método de su(s) clase(s) base, y un método puede llamar al método de la clase base con el mismo nombre
