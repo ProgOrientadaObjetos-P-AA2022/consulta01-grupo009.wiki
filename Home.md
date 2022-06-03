@@ -37,6 +37,7 @@ Podemos identificar de qué clase es jorge, y qué espacio ocupa en la memoria e
 ![Texto alternativo](https://i.postimg.cc/gJ6dJ2V6/14.png)
 
 #### **Atributos**
+
 Los atributos son como propiedades que queremos añadir a la clase (tipo). Por ejemplo, para nuestra clase Person, vamos a añadir dos atributos: name y school.
 
 ![Imagen no cargada](https://i.postimg.cc/qv5sP2rr/15.png)
