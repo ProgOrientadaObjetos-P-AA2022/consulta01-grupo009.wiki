@@ -31,7 +31,7 @@ Para crear una instancia (objeto) de esta clase, simplemente haremos lo siguient
 
 Esto significa que hemos creado un nuevo objeto jorge del tipo Person. Para crear un objeto solo debemos escribir el nombre de la clase, seguido de unos paréntesis.
 
-Podemos identificar de qué clase es jorge, y qué espacio ocupa en la memoria escribiendo: print (jorge). En ese caso, obtendrás algo similar a:
 
+Podemos identificar de qué clase es jorge, y qué espacio ocupa en la memoria escribiendo: print (jorge). En ese caso, obtendrás algo similar a:
 
 ![Texto alternativo](https://i.postimg.cc/gJ6dJ2V6/14.png)
