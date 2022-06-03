@@ -8,7 +8,7 @@ Python es un lenguaje de programación de alto nivel que se utiliza para desarro
 - En el aprendizaje automático siendo esto de mucha ayuda para las (IA)
 - En el desarrollo web
 - En la creación de juegos y gráficos 3D
-### [**Clases,**](https://docs.python.org/es/3/tutorial/classes.html#:~:text=Las%20clases%20de%20Python%20proveen,clase%20base%20con%20el%20mismo) [**objetos**](https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#:~:text=Python%20es%20un%20lenguaje%20orientado%20a%20objetos,-S%C3%AD%2C%20soy%20un&text=Cuando%20creas%20una%20variable%20y,Y%20as%C3%AD%20podr%C3%ADa%20seguir%20indefinidamente.) [**y constructores en Python**]()
+### [**Clases,**](https://docs.python.org/es/3/tutorial/classes.html#:~:text=Las%20clases%20de%20Python%20proveen,clase%20base%20con%20el%20mismo) [**objetos**](https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#:~:text=Python%20es%20un%20lenguaje%20orientado%20a%20objetos,-S%C3%AD%2C%20soy%20un&text=Cuando%20creas%20una%20variable%20y,Y%20as%C3%AD%20podr%C3%ADa%20seguir%20indefinidamente.) [**y constructores en Python**](https://es.acervolima.com/constructores-en-python/)
 Las clases proveen una forma de empaquetar datos y funcionalidad juntos. Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nuevas instancias de ese tipo. Cada instancia de clase puede tener atributos adjuntos para mantener su estado. Las instancias de clase también pueden tener métodos (definidos por su clase) para modificar su estado. Python es un lenguaje orientado a objetos, de modo que tiene soporte de primer nivel para la creación de clases. No obstante, no es condición necesaria hacer uso de ellas para poder crear un programa (esto ocurre en otros lenguajes, como Java).
 
 
