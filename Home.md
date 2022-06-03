@@ -74,7 +74,7 @@ La función constructora se utiliza para inicializar todos los atributos de la c
 
 Creamos un constructor no parametrizado para la clase Person y creamos un objeto de clase Person en la función main. El constructor fue llamado cuando creamos el objeto con p1 = Person().
 
-#### **Crear varios constructores**
+#### [**Crear varios constructores**](https://www.iteramos.com/pregunta/26733/multiples-constructores-en-python)
 
 
 En varios lenguajes de programacion, existe un concepto llamado constructores múltiples donde podemos crear tantos constructores para una sola clase como queramos. Desafortunadamente, no podemos definir varios constructores para una sola clase en Python. Un método general para sortear esta limitación es utilizar un constructor de parámetros predeterminado. Un constructor de parámetros predeterminado es el que asigna automáticamente un valor a sus atributos de clase si no se pasa ningún parámetro al crear el objeto de clase. El constructor de parámetros predeterminado asigna el valor especificado al atributo de clase si se especifica algún valor durante la creación del objeto.
@@ -90,3 +90,4 @@ Creamos un constructor de parámetros predeterminado en el código anterior espe
 * https://www.akademus.es/blog/programacion/principales-usos-python/
 * https://docs.python.org/es/3/tutorial/classes.html#:~:text=Las%20clases%20de%20Python%20proveen,clase%20base%20con%20el%20mismo
 * https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#:~:text=Python%20es%20un%20lenguaje%20orientado%20a%20objetos,-S%C3%AD%2C%20soy%20un&text=Cuando%20creas%20una%20variable%20y,Y%20as%C3%AD%20podr%C3%ADa%20seguir%20indefinidamente.
+* https://www.iteramos.com/pregunta/26733/multiples-constructores-en-python
