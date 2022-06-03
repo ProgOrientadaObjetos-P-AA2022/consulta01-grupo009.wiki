@@ -52,3 +52,9 @@ Los métodos son cómo funciones en Python, ya que se definen con la palabra cla
 
 
 ![Imagen no cargada](https://i.postimg.cc/B6QMs4y9/17.png)
+
+Los métodos son como funciones. Sin embargo, la principal diferencia es que los métodos necesitan tener un argumento llamado self, que se refiere al objeto del método que está siendo llamado (es decir jorge). En una llamada al método, no necesitamos pasar self como un argumento, Python se encargará de eso por nosotros.
+
+Si no ponemos self como argumento en print_name(), Python arrojará un error similar a este:
+
+![Imagen no cargada](https://i.postimg.cc/MpgnqDFW/18.png)
