@@ -8,7 +8,7 @@ Python es un lenguaje de programación de alto nivel que se utiliza para desarro
 - En el aprendizaje automático siendo esto de mucha ayuda para las (IA)
 - En el desarrollo web
 - En la creación de juegos y gráficos 3D
-### **Clases en Python**
+### **Clases, objetos y constructores en Python**
 Las clases proveen una forma de empaquetar datos y funcionalidad juntos. Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nuevas instancias de ese tipo. Cada instancia de clase puede tener atributos adjuntos para mantener su estado. Las instancias de clase también pueden tener métodos (definidos por su clase) para modificar su estado. Python es un lenguaje orientado a objetos, de modo que tiene soporte de primer nivel para la creación de clases. No obstante, no es condición necesaria hacer uso de ellas para poder crear un programa (esto ocurre en otros lenguajes, como Java).
 
 
@@ -64,3 +64,7 @@ Si no ponemos self como argumento en print_name(), Python arrojará un error sim
 Por supuesto, puedes pasar más de un argumento al método. Vamos a hacer el proceso de imprimir el nombre y la escuela en un solo método.
 
 ![Imagen no cargada](https://i.postimg.cc/Pq4NYjqq/19.png)
+
+#### **Constructores**
+
+La función constructora se utiliza para inicializar todos los atributos de la clase. El nombre de esta función constructora es el mismo que el de la clase. El concepto de función constructora es el mismo en Python pero, el nombre de la función constructora es __init__() para todas las clases. El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama. 
