@@ -21,3 +21,5 @@ Las clases de Python proveen todas las características normales de la Programac
 ![Texto alternativo](https://i.postimg.cc/HkbDyhRV/11.png)
 
 La definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase (identificador). Ten en cuenta que el nombre de la clase sigue las mismas reglas que los nombres de variables en Python, es decir, solo pueden comenzar con una letra o un subrayado _, y solo pueden contener letras, números o guiones bajos.
+
+*La sentencia pass no hace nada. Puede ser utilizada cuando se requiere una sentencia sintácticamente pero programa no requiere acción alguna*
