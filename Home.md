@@ -19,22 +19,22 @@ Las clases de Python proveen todas las características normales de la Programac
 
 La definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase (identificador). Ten en cuenta que el nombre de la clase sigue las mismas reglas que los nombres de variables en Python, es decir, solo pueden comenzar con una letra o un subrayado _, y solo pueden contener letras, números o guiones bajos.
 
-![Texto alternativo](https://i.postimg.cc/HkbDyhRV/11.png)
+![Imagen no cargada](https://i.postimg.cc/HkbDyhRV/11.png)
 
 *La sentencia pass no hace nada. Puede ser utilizada cuando se requiere una sentencia sintácticamente, pero el programa no requiere acción alguna*
 
-![Texto alternativo](https://i.postimg.cc/br6bLg5n/12.png)
+![Imagen no cargada](https://i.postimg.cc/br6bLg5n/12.png)
 
 Para crear una instancia (objeto) de esta clase, simplemente haremos lo siguiente:
 
-![Texto alternativo](https://i.postimg.cc/6qdRxwTd/13.png)
+![Imagen no cargada](https://i.postimg.cc/6qdRxwTd/13.png)
 
 Esto significa que hemos creado un nuevo objeto jorge del tipo Person. Para crear un objeto solo debemos escribir el nombre de la clase, seguido de unos paréntesis.
 
 
 Podemos identificar de qué clase es jorge, y qué espacio ocupa en la memoria escribiendo: print (jorge). En ese caso, obtendrás algo similar a:
 
-![Texto alternativo](https://i.postimg.cc/gJ6dJ2V6/14.png)
+![Imagen no cargada](https://i.postimg.cc/gJ6dJ2V6/14.png)
 
 #### **Atributos**
 
@@ -45,3 +45,9 @@ Los atributos son como propiedades que queremos añadir a la clase (tipo). Por e
 Ahora, vamos a crear un nuevo objeto del tipo Person con más detalle, completando estos atributos que acabamos de añadir:
 
 ![Imagen no cargada](https://i.postimg.cc/qRnWhkwt/16.png)
+
+#### **Metodos**
+
+Los métodos son cómo funciones en Python, ya que se definen con la palabra clave def y cuentan con el mismo formato que las funciones. En nuestra clase, vamos a definir un método que imprima el nombre (name) y la escuela (school) de una persona (Person).
+
+![Imagen no cargada](https://i.postimg.cc/B6QMs4y9/17.png)
