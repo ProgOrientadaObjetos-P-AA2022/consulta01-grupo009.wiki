@@ -14,7 +14,7 @@ Las clases proveen una forma de empaquetar datos y funcionalidad juntos. Al crea
 
 Las clases de Python proveen todas las características normales de la Programación Orientada a Objetos: el mecanismo de la herencia de clases permite múltiples clases base, una clase derivada puede sobreescribir cualquier método de su(s) clase(s) base, y un método puede llamar al método de la clase base con el mismo nombre
 
-#### **Clases y Objetos**
+#### [**Clases y**](https://docs.python.org/es/3/tutorial/classes.html#:~:text=Las%20clases%20de%20Python%20proveen,clase%20base%20con%20el%20mismo) [**Objetos**](https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#:~:text=Python%20es%20un%20lenguaje%20orientado%20a%20objetos,-S%C3%AD%2C%20soy%20un&text=Cuando%20creas%20una%20variable%20y,Y%20as%C3%AD%20podr%C3%ADa%20seguir%20indefinidamente.)
 ¿Cómo crearíamos una clase en Python? La estructura de clase más simple en Python luciría de la siguiente manera:
 
 La definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase (identificador). Ten en cuenta que el nombre de la clase sigue las mismas reglas que los nombres de variables en Python, es decir, solo pueden comenzar con una letra o un subrayado _, y solo pueden contener letras, números o guiones bajos.
@@ -65,7 +65,7 @@ Por supuesto, puedes pasar más de un argumento al método. Vamos a hacer el pro
 
 ![Imagen no cargada](https://i.postimg.cc/Pq4NYjqq/19.png)
 
-#### **Constructores**
+#### [**Constructores**](https://es.acervolima.com/constructores-en-python/)
 
 
 La función constructora se utiliza para inicializar todos los atributos de la clase. El nombre de esta función constructora es el mismo que el de la clase. El concepto de función constructora es el mismo en Python, pero el nombre de la función constructora es __init__() para todas las clases. El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama. 
