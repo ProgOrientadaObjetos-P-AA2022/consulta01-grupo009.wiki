@@ -36,7 +36,7 @@ Podemos identificar de qué clase es jorge, y qué espacio ocupa en la memoria e
 
 ![Imagen no cargada](https://i.postimg.cc/gJ6dJ2V6/14.png)
 
-#### **Atributos**
+#### [**Atributos**](https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/)
 
 Los atributos son como propiedades que queremos añadir a la clase (tipo). Por ejemplo, para nuestra clase Person, vamos a añadir dos atributos: name y school.
 
@@ -46,7 +46,7 @@ Ahora, vamos a crear un nuevo objeto del tipo Person con más detalle, completan
 
 ![Imagen no cargada](https://i.postimg.cc/qRnWhkwt/16.png)
 
-#### **Metodos**
+#### [**Metodos**](https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/)
 
 Los métodos son cómo funciones en Python, ya que se definen con la palabra clave def y cuentan con el mismo formato que las funciones. En nuestra clase, vamos a definir un método que imprima el nombre (name) y la escuela (school) de una persona (Person).
 
@@ -89,5 +89,6 @@ Creamos un constructor de parámetros predeterminado en el código anterior espe
 * https://datademia.es/blog/que-es-python
 * https://www.akademus.es/blog/programacion/principales-usos-python/
 * https://docs.python.org/es/3/tutorial/classes.html#:~:text=Las%20clases%20de%20Python%20proveen,clase%20base%20con%20el%20mismo
+* https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/
 * https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#:~:text=Python%20es%20un%20lenguaje%20orientado%20a%20objetos,-S%C3%AD%2C%20soy%20un&text=Cuando%20creas%20una%20variable%20y,Y%20as%C3%AD%20podr%C3%ADa%20seguir%20indefinidamente.
 * https://www.iteramos.com/pregunta/26733/multiples-constructores-en-python
