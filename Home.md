@@ -58,4 +58,4 @@ Los métodos son como funciones. Sin embargo, la principal diferencia es que los
 Si no ponemos self como argumento en print_name(), Python arrojará un error similar a este:
 
 
-![Imagen no cargada](https://i.postimg.cc/MpgnqDFW/18.png)
+![Imagen no cargada](https://i.postimg.cc/bJwcMX9d/18.png)
