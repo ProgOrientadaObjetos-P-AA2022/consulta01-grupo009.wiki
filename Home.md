@@ -10,6 +10,9 @@ Python es un lenguaje de programación de alto nivel que se utiliza para desarro
 - En la creación de juegos y gráficos 3D
 ### **Clases en Python**
 Las clases proveen una forma de empaquetar datos y funcionalidad juntos. Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nuevas instancias de ese tipo. Cada instancia de clase puede tener atributos adjuntos para mantener su estado. Las instancias de clase también pueden tener métodos (definidos por su clase) para modificar su estado. Python es un lenguaje orientado a objetos, de modo que tiene soporte de primer nivel para la creación de clases. No obstante, no es condición necesaria hacer uso de ellas para poder crear un programa (esto ocurre en otros lenguajes, como Java).
-##### Clases y Obejtos 
+
 
 Las clases de Python proveen todas las características normales de la Programación Orientada a Objetos: el mecanismo de la herencia de clases permite múltiples clases base, una clase derivada puede sobreescribir cualquier método de su(s) clase(s) base, y un método puede llamar al método de la clase base con el mismo nombre
+
+#### **Clases y Objetos**
+¿Cómo crearíamos una clase en Python? La estructura de clase más simple en Python luciría de la siguiente manera:
