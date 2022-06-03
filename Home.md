@@ -50,4 +50,5 @@ Ahora, vamos a crear un nuevo objeto del tipo Person con más detalle, completan
 
 Los métodos son cómo funciones en Python, ya que se definen con la palabra clave def y cuentan con el mismo formato que las funciones. En nuestra clase, vamos a definir un método que imprima el nombre (name) y la escuela (school) de una persona (Person).
 
+
 ![Imagen no cargada](https://i.postimg.cc/B6QMs4y9/17.png)
