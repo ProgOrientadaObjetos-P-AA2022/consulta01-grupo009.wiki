@@ -41,3 +41,7 @@ Podemos identificar de qué clase es jorge, y qué espacio ocupa en la memoria e
 Los atributos son como propiedades que queremos añadir a la clase (tipo). Por ejemplo, para nuestra clase Person, vamos a añadir dos atributos: name y school.
 
 ![Imagen no cargada](https://i.postimg.cc/qv5sP2rr/15.png)
+
+Ahora, vamos a crear un nuevo objeto del tipo Person con más detalle, completando estos atributos que acabamos de añadir:
+
+![Imagen no cargada](https://i.postimg.cc/qRnWhkwt/16.png)
