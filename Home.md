@@ -59,3 +59,5 @@ Si no ponemos self como argumento en print_name(), Python arrojará un error sim
 
 
 ![Imagen no cargada](https://i.postimg.cc/bJwcMX9d/18.png)
+
+Por supuesto, puedes pasar más de un argumento al método. Vamos a hacer el proceso de imprimir el nombre y la escuela en un solo método.
