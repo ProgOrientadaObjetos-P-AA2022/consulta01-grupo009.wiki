@@ -85,3 +85,5 @@ En varios lenguajes de programacion, existe un concepto llamado constructores m�
 Creamos un constructor de parámetros predeterminado en el código anterior especificando el valor predeterminado durante la definición de la función. El constructor de la clase Person toma un nombre de parámetro y lo asigna al parámetro de clase name. El valor predeterminado del nombre del parámetro es Tom. Creamos dos objetos p1 y p2 de la clase Person en la función principal. El objeto p1 no especifica ningún valor durante la inicialización; el objeto p2 pasa Mark como parámetro de constructor. Luego llamamos a la función show() con p1 y p2. La función show() muestra el valor del atributo name. Cuando p1 llama a la función show(), la salida es el valor predeterminado Name = Tom, pero cuando p2 llama a la función show(), la salida es Name = Mark porque especificamos Mark mientras crea el objeto p2.
 
 ## Bibliografia
+
+[Python](https://datademia.es/blog/que-es-python)
