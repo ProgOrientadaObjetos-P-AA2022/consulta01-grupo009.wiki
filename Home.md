@@ -86,4 +86,4 @@ Creamos un constructor de parámetros predeterminado en el código anterior espe
 
 ## Bibliografia
 
-[Python](https://datademia.es/blog/que-es-python)
+* https://datademia.es/blog/que-es-python
