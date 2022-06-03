@@ -19,3 +19,4 @@ Las clases de Python proveen todas las características normales de la Programac
 
 
 !https://i.postimg.cc/50x4PVLH/Screen-Shot-20220602232325.png
+![Texto alternativo](https://i.postimg.cc/50x4PVLH/Screen-Shot-20220602232325.png)
