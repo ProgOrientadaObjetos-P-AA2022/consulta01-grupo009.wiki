@@ -68,3 +68,6 @@ Por supuesto, puedes pasar más de un argumento al método. Vamos a hacer el pro
 #### **Constructores**
 
 La función constructora se utiliza para inicializar todos los atributos de la clase. El nombre de esta función constructora es el mismo que el de la clase. El concepto de función constructora es el mismo en Python pero, el nombre de la función constructora es __init__() para todas las clases. El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama. 
+
+
+![Imagen no cargada](https://i.postimg.cc/mkRPHgYh/20.png)
