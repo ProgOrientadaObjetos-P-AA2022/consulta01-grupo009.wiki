@@ -33,4 +33,5 @@ Esto significa que hemos creado un nuevo objeto jorge del tipo Person. Para crea
 
 Podemos identificar de qué clase es jorge, y qué espacio ocupa en la memoria escribiendo: print (jorge). En ese caso, obtendrás algo similar a:
 
+
 ![Texto alternativo](https://i.postimg.cc/gJ6dJ2V6/14.png)
