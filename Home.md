@@ -16,3 +16,6 @@ Las clases de Python proveen todas las características normales de la Programac
 
 #### **Clases y Objetos**
 ¿Cómo crearíamos una clase en Python? La estructura de clase más simple en Python luciría de la siguiente manera:
+
+
+!https://i.postimg.cc/50x4PVLH/Screen-Shot-20220602232325.png
