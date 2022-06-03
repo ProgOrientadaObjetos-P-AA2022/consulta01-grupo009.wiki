@@ -79,4 +79,5 @@ Creamos un constructor no parametrizado para la clase Person y creamos un objeto
 
 En varios lenguajes de programacion, existe un concepto llamado constructores múltiples donde podemos crear tantos constructores para una sola clase como queramos. Desafortunadamente, no podemos definir varios constructores para una sola clase en Python. Un método general para sortear esta limitación es utilizar un constructor de parámetros predeterminado. Un constructor de parámetros predeterminado es el que asigna automáticamente un valor a sus atributos de clase si no se pasa ningún parámetro al crear el objeto de clase. El constructor de parámetros predeterminado asigna el valor especificado al atributo de clase si se especifica algún valor durante la creación del objeto.
 
+
 ![Imagen no cargada](https://i.postimg.cc/9M3dLT5f/21.png)
