@@ -24,3 +24,7 @@ La definición de una clase comienza con la palabra clave class, y className ser
 *La sentencia pass no hace nada. Puede ser utilizada cuando se requiere una sentencia sintácticamente, pero el programa no requiere acción alguna*
 
 ![Texto alternativo](https://i.postimg.cc/br6bLg5n/12.png)
+
+Para crear una instancia (objeto) de esta clase, simplemente haremos lo siguiente:
+
+![Texto alternativo](https://i.postimg.cc/6qdRxwTd/13.png)
